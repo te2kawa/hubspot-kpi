@@ -1,0 +1,44 @@
+.slot {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 10px 12px;
+  margin-top: 8px;
+  background: var(--bg);
+}
+.head {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  margin-bottom: 6px;
+}
+.pickerRow {
+  display: flex;
+  gap: 5px;
+  margin-top: 6px;
+  align-items: center;
+}
+.pickerRow select { flex: 1; min-width: 0; }
+.addBtn {
+  font-size: 11px;
+  padding: 5px 12px;
+  border-radius: var(--radius);
+  border: 1px solid var(--border-strong);
+  background: var(--bg-3);
+  color: var(--text-2);
+  white-space: nowrap;
+}
+.addBtn:hover { color: var(--text); border-color: var(--blue); }
+.dpRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 8px;
+}
+.dpRow label {
+  font-size: 11px;
+  color: var(--text-3);
+  white-space: nowrap;
+  min-width: 42px;
+}
+.dpRow select { flex: 1; }

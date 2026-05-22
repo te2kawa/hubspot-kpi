@@ -1,0 +1,38 @@
+.area {
+  min-height: 34px;
+  padding: 4px;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius);
+  background: var(--bg-2);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 3px;
+}
+.placeholder {
+  font-size: 12px;
+  color: var(--text-3);
+  padding: 2px 4px;
+}
+.tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 11px;
+  padding: 3px 8px;
+  border-radius: 20px;
+  border: 1px solid var(--border-strong);
+  background: var(--bg-3);
+  color: var(--text);
+}
+.rm {
+  background: none;
+  border: none;
+  color: var(--text-3);
+  font-size: 13px;
+  line-height: 1;
+  padding: 0;
+  cursor: pointer;
+  transition: color 0.1s;
+}
+.rm:hover { color: var(--text); }

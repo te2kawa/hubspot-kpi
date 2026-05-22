@@ -1,0 +1,208 @@
+.app { min-height: 100vh; display: flex; flex-direction: column; }
+
+/* Header */
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(14,15,17,0.92);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border);
+}
+.headerInner {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 24px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+.logoArea { display: flex; align-items: baseline; gap: 8px; }
+.logo {
+  font-family: 'DM Mono', monospace;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--blue);
+  letter-spacing: 0.1em;
+  background: var(--blue-dim);
+  padding: 2px 8px;
+  border-radius: 4px;
+}
+.logoSub { font-size: 13px; color: var(--text-2); }
+.tabs { display: flex; gap: 2px; }
+.tab {
+  font-size: 12px;
+  padding: 5px 14px;
+  border-radius: 6px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--text-2);
+  font-family: inherit;
+}
+.tab:hover { color: var(--text); }
+.tab.active { background: var(--bg-3); color: var(--text); border-color: var(--border-strong); }
+
+/* Main */
+.main { flex: 1; max-width: 1100px; margin: 0 auto; width: 100%; padding: 24px; }
+
+/* Sections */
+.section {
+  background: var(--bg-2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 16px 18px;
+  margin-bottom: 14px;
+}
+.sectionTitle {
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-3);
+  margin-bottom: 12px;
+}
+
+/* Owner */
+.ownerRow { margin-bottom: 14px; }
+.fieldLabel {
+  display: block;
+  font-size: 11px;
+  color: var(--text-3);
+  margin-bottom: 6px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  font-weight: 500;
+}
+.ownerPicker { display: flex; gap: 6px; margin-top: 6px; }
+.ownerPicker select { flex: 1; }
+
+/* Period */
+.periodRow {}
+.presets { display: flex; flex-wrap: wrap; gap: 5px; margin-bottom: 10px; align-items: center; }
+.presetBtn {
+  font-size: 11px;
+  padding: 4px 12px;
+  border-radius: 20px;
+  border: 1px solid var(--border-strong);
+  background: transparent;
+  color: var(--text-2);
+  font-family: inherit;
+  transition: all 0.12s;
+}
+.presetBtn:hover { color: var(--text); border-color: var(--blue); }
+.presetActive { background: var(--blue-dim); color: var(--blue); border-color: var(--blue); }
+.compareChk {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 11px;
+  color: var(--text-2);
+  cursor: pointer;
+  margin-left: 6px;
+  user-select: none;
+}
+.compareChk input { width: 13px; height: 13px; cursor: pointer; accent-color: var(--blue); }
+.dateInputs { display: flex; gap: 10px; flex-wrap: wrap; align-items: flex-end; }
+.dateField { display: flex; flex-direction: column; gap: 4px; min-width: 140px; }
+.dateField label { font-size: 11px; color: var(--text-3); }
+.prevInfo {
+  font-size: 11px;
+  color: var(--text-3);
+  padding: 6px 10px;
+  background: var(--bg-3);
+  border-radius: var(--radius);
+  align-self: flex-end;
+  white-space: nowrap;
+}
+
+/* Metric blocks */
+.metrics { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 14px; }
+.metricBlock {
+  flex: 1;
+  min-width: 260px;
+  background: var(--bg-2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 14px 16px;
+}
+.metricBlockTitle {
+  font-size: 12px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+/* Fetch */
+.fetchRow { display: flex; justify-content: center; margin-bottom: 12px; }
+.fetchBtn {
+  font-family: 'DM Mono', monospace;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  padding: 10px 28px;
+  border-radius: var(--radius);
+  border: 1px solid var(--blue);
+  background: var(--blue-dim);
+  color: var(--blue);
+  transition: all 0.15s;
+}
+.fetchBtn:hover { background: var(--blue); color: #fff; }
+.fetchBtn:disabled { opacity: 0.4; cursor: not-allowed; }
+
+/* Card grid */
+.cardGrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; margin-bottom: 14px; }
+
+/* Compare charts */
+.compareRow { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 14px; }
+
+/* Snapshot */
+.snapBox {
+  border: 1px solid rgba(62,207,142,0.3);
+  border-radius: var(--radius-lg);
+  padding: 14px 16px;
+  background: rgba(62,207,142,0.04);
+  margin-bottom: 20px;
+}
+.snapTitle { font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; color: var(--green); margin-bottom: 4px; }
+.snapPeriod { font-size: 11px; color: rgba(62,207,142,0.6); margin-bottom: 10px; }
+.snapRow { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.snapInput { flex: 1; min-width: 180px; }
+.saveBtn {
+  font-family: 'DM Mono', monospace;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  padding: 8px 16px;
+  border-radius: var(--radius);
+  border: 1px solid rgba(62,207,142,0.5);
+  background: transparent;
+  color: var(--green);
+  white-space: nowrap;
+}
+.saveBtn:hover { background: var(--green-dim); }
+.saveStatus { font-size: 11px; color: var(--green); margin-top: 6px; }
+
+/* Add btn shared */
+.addBtn {
+  font-size: 11px;
+  padding: 5px 12px;
+  border-radius: var(--radius);
+  border: 1px solid var(--border-strong);
+  background: var(--bg-3);
+  color: var(--text-2);
+  white-space: nowrap;
+  font-family: inherit;
+}
+.addBtn:hover { color: var(--text); border-color: var(--blue); }
+
+/* Trend tab */
+.trendTab {}
+.trendHeader { display: flex; gap: 10px; align-items: center; margin-bottom: 12px; flex-wrap: wrap; }
+.sheetLink { font-size: 12px; color: var(--text-2); text-decoration: none; }
+.sheetLink:hover { color: var(--blue); }
+.scroll { overflow-x: auto; margin-bottom: 16px; }
+.snapTable { width: 100%; border-collapse: collapse; font-size: 11px; white-space: nowrap; }
+.snapTable th { text-align: left; padding: 6px 10px; border-bottom: 1px solid var(--border-strong); color: var(--text-3); font-weight: 500; }
+.snapTable td { padding: 6px 10px; border-bottom: 1px solid var(--border); color: var(--text-2); }
+.snapTable tr:hover td { background: var(--bg-3); }
